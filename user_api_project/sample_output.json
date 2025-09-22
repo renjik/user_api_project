@@ -1,0 +1,24 @@
+{
+  "saved": 2,
+  "rejected": 2,
+  "errors": [
+    {
+      "row": 3,
+      "errors": {
+        "name": [
+          "Name must be a non-empty string."
+        ],
+        "email": [
+          "Enter a valid email address."
+        ],
+        "age": [
+          "Ensure this value is less than or equal to 120."
+        ]
+      }
+    },
+    {
+      "row": 4,
+      "error": "Duplicate email."
+    }
+  ]
+}
